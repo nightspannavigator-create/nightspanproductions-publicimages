@@ -70,6 +70,18 @@ Release (BBS link):
 [url=https://github.com/nightspannavigator-create/ahiii-benchmark/releases/tag/v1.7.1]AHIII 64-bit Beta Benchmark Reporter[/url]
 ```
 
+## 06 · Aces High community — returning players (Reddit screenshot)
+
+<a href="https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-reddit-community-returns-2026-12-04.jpg"><img src="images/ahiii-reddit-community-returns-2026-12-04.jpg" alt="Aces High Reddit discussion with returning players" width="500"></a>
+
+[Open the full-size image](https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-reddit-community-returns-2026-12-04.jpg)
+
+BBCode (approximately 500 × 1080 pixels):
+
+```text
+[img width=500 height=1080]https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-reddit-community-returns-2026-12-04.jpg[/img]
+```
+
 ---
 
 Only individually approved public images are listed here. Original approved files are archived in the Productions media Drive route. Independent Aces High III fan production, not affiliated with HiTech Creations.
