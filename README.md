@@ -40,6 +40,36 @@ BBCode (approximately 500 × 456 pixels):
 [img width=500 height=456]https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-4-1.png[/img]
 ```
 
+## 04 · AHIII Benchmark 1.7.1 — Offline mode
+
+<a href="https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-7-1-offline.png"><img src="images/ahiii-benchmark-1-7-1-offline.png" alt="AHIII Benchmark 1.7.1 offline benchmark mode interface" width="500"></a>
+
+[Open the full-size image](https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-7-1-offline.png)
+
+BBCode (approximately 500 × 472 pixels):
+
+```text
+[img width=500 height=472]https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-7-1-offline.png[/img]
+```
+
+## 05 · AHIII Benchmark 1.7.1 — Online mode
+
+<a href="https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-7-1-online.png"><img src="images/ahiii-benchmark-1-7-1-online.png" alt="AHIII Benchmark 1.7.1 online session mode interface" width="500"></a>
+
+[Open the full-size image](https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-7-1-online.png)
+
+BBCode (approximately 500 × 477 pixels):
+
+```text
+[img width=500 height=477]https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-benchmark-1-7-1-online.png[/img]
+```
+
+Release (BBS link):
+
+```text
+[url=https://github.com/nightspannavigator-create/ahiii-benchmark/releases/tag/v1.7.1]AHIII 64-bit Beta Benchmark Reporter[/url]
+```
+
 ---
 
 Only individually approved public images are listed here. Original approved files are archived in the Productions media Drive route. Independent Aces High III fan production, not affiliated with HiTech Creations.
