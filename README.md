@@ -82,6 +82,18 @@ BBCode (approximately 500 × 1080 pixels):
 [img width=500 height=1080]https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/ahiii-reddit-community-returns-2026-12-04.jpg[/img]
 ```
 
+## 07 · r/flightsim — $400 flight simulator setup for a 12-year-old (Reddit screenshot)
+
+<a href="https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/reddit-flightsim-12-year-old-400-setup-2026-12-05.jpg"><img src="images/reddit-flightsim-12-year-old-400-setup-2026-12-05.jpg" alt="r/flightsim question about a realistic home simulator for a 12-year-old under $400" width="500"></a>
+
+[Open the full-size image](https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/reddit-flightsim-12-year-old-400-setup-2026-12-05.jpg)
+
+BBCode (approximately 500 × 774 pixels):
+
+```text
+[img width=500 height=774]https://raw.githubusercontent.com/nightspannavigator-create/nightspanproductions-publicimages/main/images/reddit-flightsim-12-year-old-400-setup-2026-12-05.jpg[/img]
+```
+
 ---
 
 Only individually approved public images are listed here. Original approved files are archived in the Productions media Drive route. Independent Aces High III fan production, not affiliated with HiTech Creations.
